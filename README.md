@@ -330,6 +330,7 @@ This software is used internally at the Politehnica University of Timisoara to u
 In this form the software serves merely as a proof of concept, it is not optimized. It is part of an internal research project using non-budgetary funds.
 
 Principal Investigator: Alin-Adrian Anton <alin.anton@cs.upt.ro>
+
 Project members: Petra Csereoka <petra.csereoka@cs.upt.ro>
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
