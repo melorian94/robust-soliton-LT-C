@@ -1,0 +1,29 @@
+# Ignore Build artifacts
+*.o
+*.out
+*.bin
+*.exe
+
+# Ignore Logs
+*.log
+log.txt
+
+# Ignore VSCode files
+.vscode/
+
+# Ignore Build directories
+build/
+output/
+input/
+doxygen-docs/
+
+# Keep source code tracked
+!*.c
+!*.h
+!Makefile
+!examples/
+!examples/**
+!src/
+!src/**
+!Doxyfile
+!README.md
